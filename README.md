@@ -3,14 +3,13 @@
 [![GitHub Badge](https://img.shields.io/github/followers/anytko?style=social)](https://github.com/anytko?tab=followers)
 [![BlueSky Badge](https://img.shields.io/badge/BlueSky-Follow-blue)](https://bsky.app/profile/alivianytko.bsky.social)
 [![Google Scholar Badge](https://img.shields.io/badge/Google-Scholar-lightgrey)](https://scholar.google.com/citations?user=1VtM4GcAAAAJ&hl=en)
-[![UTK Badge](https://img.shields.io/badge/UTK-Student-orange)](https://eeb.utk.edu/people/alivia-nytko/)
 [![LinkedIn Badge](https://img.shields.io/badge/My-LinkedIn-blue)](https://www.linkedin.com/in/alivia-nytko-1a8b00271/)
 [![CV Badge](https://img.shields.io/badge/My-CV-critical)](https://anytko.github.io/CV_Alivia_Nytko%20copy.pdf)
 
 ---
 ### Bio
 
-I am a PhD candidate in Ecology and Evolutionary Biology at the University of Tennessee Knoxville. I study eco-evolutionary dynamics using a broad range of theorhetical frameworks, open source data, and phylogenetics. I create software tools (e.g. R and Python packages) to bridge science, computation, visualization, and application with a special focus on species rarity and biodiversity.
+I am a Postdoc in Ecology and Evolutionary Biology at Yale University. I study eco-evolutionary dynamics using a broad range of theorhetical frameworks, open source data, and phylogenetics. I create software tools (e.g. R and Python packages) to bridge science, computation, visualization, and application with a special focus on species rarity and biodiversity.
 
 ---
 ### Interests
